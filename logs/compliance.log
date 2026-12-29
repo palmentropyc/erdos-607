@@ -1,0 +1,2 @@
+=== Checking pure-stdlib & zero-assert compliance ===
+Compliance OK: both scripts use pure Python 3 stdlib only and zero assert statements.
